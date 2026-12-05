@@ -2,7 +2,9 @@
 
 A no-login, browser-based Kanban case study for product-safety readiness on a German e-commerce marketplace. The static board opens directly in a browser and uses no backend, credentials, or external API calls.
 
-**Live board:** https://buildforequality.github.io/germany-marketplace-safety-kanban/
+**Board URL:** https://buildforequality.github.io/germany-marketplace-safety-kanban/
+
+The repository owner must enable GitHub Pages with the GitHub Actions source before this URL is available.
 
 ![Marketplace safety readiness board](screenshots/board.png)
 
@@ -39,4 +41,4 @@ Then visit `http://localhost:8000`.
 
 ## Deployment
 
-`.github/workflows/pages.yml` publishes the repository root to GitHub Pages on pushes to `main` and on manual workflow dispatch. In repository settings, Pages should use **GitHub Actions** as the build and deployment source.
+`.github/workflows/pages.yml` publishes the repository root to GitHub Pages on pushes to `main` and on manual workflow dispatch. In repository settings, enable Pages and choose **GitHub Actions** as the build and deployment source. The workflow cannot publish until Pages is enabled.
