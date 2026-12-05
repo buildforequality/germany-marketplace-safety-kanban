@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7fb">
+    <meta name="description" content="A practical Kanban case study for German e-commerce marketplace product-safety readiness.">
+    <title>Marketplace safety readiness | Fieldnotes</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#board">Skip to board</a>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Fieldnotes home">
+        <span class="brand-mark" aria-hidden="true">F</span>
+        <span>fieldnotes<span class="brand-dot">.</span></span>
+      </a>
+      <div class="topbar-meta">
+        <span class="workspace-label"><span class="status-dot" aria-hidden="true"></span>Independent case study</span>
+        <a class="source-link" href="https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng" target="_blank" rel="noreferrer">GPSR · Article 22 <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <div class="eyebrow"><span class="eyebrow-line"></span>OPERATIONS / PRODUCT SAFETY</div>
+        <div class="intro-row">
+          <div class="intro-copy">
+            <h1 id="page-title">Safer listings.<br><span>Clearer operations.</span></h1>
+            <p class="lead">A working board for product-safety readiness on a German e-commerce marketplace.</p>
+            <div class="context-note">
+              <span class="note-icon" aria-hidden="true">i</span>
+              <p>Use this case study to map the work, validate your process, and measure your own baseline. <strong>No company performance data is assumed.</strong></p>
+            </div>
+          </div>
+          <aside class="snapshot" aria-label="Board summary">
+            <div class="snapshot-label">READINESS SNAPSHOT <span class="snapshot-live">LIVE</span></div>
+            <div class="snapshot-stat"><strong id="total-count">0</strong><span>work items</span></div>
+            <div class="snapshot-divider"></div>
+            <p><span class="unknown-mark" aria-hidden="true">?</span> Operational baselines: <strong>unknown</strong></p>
+            <p class="snapshot-footnote">Measure first. Improve from evidence.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="board-section" id="board" aria-labelledby="board-heading">
+        <div class="board-heading">
+          <div>
+            <div class="board-kicker">THE WORKFLOW</div>
+            <h2 id="board-heading">Readiness board <span class="board-count" id="board-count">0 items</span></h2>
+          </div>
+          <div class="board-actions">
+            <label class="search-wrap">
+              <span class="sr-only">Search work items</span>
+              <span aria-hidden="true" class="search-icon">⌕</span>
+              <input id="search" type="search" placeholder="Find an item…" autocomplete="off">
+            </label>
+            <button class="button button-primary" id="add-work" type="button"><span aria-hidden="true">＋</span> Add work</button>
+          </div>
+        </div>
+        <p class="board-hint"><span aria-hidden="true">↔</span> Drag a card to move it, or use its “Move to” menu. On small screens, swipe horizontally.</p>
+        <div class="board-scroll" aria-label="Kanban workflow">
+          <div class="columns" id="columns"></div>
+        </div>
+      </section>
+
+      <section class="principles" aria-label="Case study principles">
+        <article class="principle">
+          <span class="principle-number">01</span>
+          <div><h3>Make the process visible</h3><p>Document safety contact points, reporting routes, and who handles each step.</p></div>
+        </article>
+        <article class="principle">
+          <span class="principle-number">02</span>
+          <div><h3>Validate listing information</h3><p>Check that product identification, manufacturer, and EU responsible-person details are available where required.</p></div>
+        </article>
+        <article class="principle">
+          <span class="principle-number">03</span>
+          <div><h3>Measure response readiness</h3><p>Test notice and authority-order handling against the applicable working-day limits.</p></div>
+        </article>
+      </section>
+
+      <aside class="local-notice" aria-label="Local board storage">
+        <span class="local-icon" aria-hidden="true">⌁</span>
+        <p><strong>Your board stays in this browser.</strong> Changes are saved on this device only and are not shared with other visitors.</p>
+        <button id="reset-board" type="button" class="text-button">Restore starter board</button>
+      </aside>
+    </main>
+
+    <footer>
+      <div><span class="brand-mark small" aria-hidden="true">F</span> Fieldnotes <span class="footer-divider">/</span> Marketplace safety readiness</div>
+      <p>Educational case study · Not legal advice · <a href="https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng" target="_blank" rel="noreferrer">Regulation (EU) 2023/988, Article 22 ↗</a></p>
+    </footer>
+
+    <dialog id="work-dialog" aria-labelledby="dialog-title">
+      <form id="work-form">
+        <div class="dialog-top">
+          <div><div class="board-kicker">BOARD ITEM</div><h2 id="dialog-title">Add a work item</h2></div>
+          <button type="button" class="icon-button" id="close-dialog" aria-label="Close dialog">×</button>
+        </div>
+        <input type="hidden" id="work-id">
+        <label class="field-label" for="work-title">Title <span aria-hidden="true">*</span></label>
+        <input class="field-input" id="work-title" name="title" required maxlength="100" placeholder="What needs to happen?">
+        <label class="field-label" for="work-description">Description</label>
+        <textarea class="field-input" id="work-description" name="description" rows="4" maxlength="500" placeholder="Add context, a next step, or a link to evidence…"></textarea>
+        <label class="field-label" for="work-column">Workflow stage</label>
+        <select class="field-input" id="work-column" name="column"></select>
+        <div class="dialog-actions">
+          <button type="button" class="button button-quiet" id="cancel-dialog">Cancel</button>
+          <button type="submit" class="button button-primary">Save item</button>
+        </div>
+      </form>
+    </dialog>
+    <div id="announcements" class="sr-only" aria-live="polite"></div>
+  </body>
+</html>
